@@ -1,0 +1,11 @@
+[project]
+name = "pydantic-platform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "logfire>=4.20.0",
+    "pydantic-ai-slim[openrouter]>=1.48.0",
+    "pydantic-ai[examples]>=1.48.0",
+]
